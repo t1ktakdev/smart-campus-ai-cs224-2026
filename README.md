@@ -1,19 +1,5 @@
-# Smart Campus AI — учебный прототип
+# Smart Campus AI
 
-## Запуск
-Откройте папку в VS Code → Live Server. Или запустите `python -m http.server 8081` и перейдите на `http://localhost:8081/login.html` или `index.html`. Chart.js подключается через CDN, в офлайне используется резервный Canvas. Хранение: localStorage.
+Educational demonstration with simulated sensor data (no physical hardware).
 
-## Защита
-1. Войдите через `login.html`, выберите одну из демонстрационных ролей.
-2. В Rooms проверьте 12 комнат и измените CO₂ A-101 на 2000 ppm, температуру на 35°C.
-3. В Analytics появятся Critical, рекомендация по вентиляции и z-score.
-4. В Devices покажите 24 устройства, поиск и симуляцию offline.
-5. В Incidents создайте, измените и удалите новую запись (CRUD); обновите страницу для проверки localStorage.
-6. Проверьте Settings → смена темы и адаптивный экран 390 px; откройте консоль.
-
-## Статус
-Модель и начальные вычисления прошли Node.js tests; клики и графики в полноценном браузере пока не проверены. Авторизация демонстрационная и не обеспечивает безопасность. GitHub Pages можно включить через Settings → Pages → Deploy from a branch → main/root после загрузки в личный репозиторий. Реальной ссылки публикации пока нет.
-
-
-## Дополнительные проверки на компьютере (18.10.2026)
-Windows 11, Chrome 155 через локальный HTTP сервер: Chart.js 4.4.8, native localStorage, мобильные версии и работа с данными подтверждены. См. WIN_REAL_HTTP_QA.json, скриншоты E_REAL_HTTP_*.png. Публикация на GitHub Pages не выполнена.
+Based on HTML, CSS and JavaScript, with localStorage and Chart.js.
